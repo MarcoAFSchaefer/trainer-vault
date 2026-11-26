@@ -1,7 +1,7 @@
 {
   "id": "trainer_vault",
   "name": "Trainer Vault",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "api": 3,
   "entry": "main.lua",
   "category": "GAMEPLAY",
@@ -13,11 +13,14 @@
   "game_version": "0.0.0-dev || >=0.3.93 <2.0.0",
   "affects_link": false,
   "dependencies": [],
-  "optional_dependencies": [],
+  "optional_dependencies": [
+    "trainer_desk",
+    "trainer_pilot"
+  ],
   "conflicts": [],
   "permissions": [
     "engine_internals"
   ],
-  "description": "Prototype. Temporary saves kept beside the real one: F5 keeps the moment, F6 goes back to the last one kept. The real save is never written.",
+  "description": "Temporary saves kept beside the real one, so a forgotten save or a moment you wish you could return to is never lost. One is kept by itself on every catch, level up, heal at a Pokemon Center and arrival in a town, and F5 keeps one now. The last ones are listed in a Trainer Desk panel, each with a button to go back to it; F6 goes back to the newest. Going back never touches the real save, and the moment you leave is kept first. If the game was closed without saving, it says so when the save is opened and offers to continue from the newest temporary save. Play time can stand still while Trainer Pilot hunts. English, Spanish, Portuguese and Japanese.",
   "github": "MarcoAFSchaefer/trainer-vault"
 }
