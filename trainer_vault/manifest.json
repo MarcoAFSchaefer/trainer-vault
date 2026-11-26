@@ -1,0 +1,23 @@
+{
+  "id": "trainer_vault",
+  "name": "Trainer Vault",
+  "version": "0.0.1",
+  "api": 3,
+  "entry": "main.lua",
+  "category": "GAMEPLAY",
+  "profile": "content",
+  "games": [
+    "firered",
+    "leafgreen"
+  ],
+  "game_version": "0.0.0-dev || >=0.3.93 <2.0.0",
+  "affects_link": false,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "permissions": [
+    "engine_internals"
+  ],
+  "description": "Prototype. Temporary saves kept beside the real one: F5 keeps the moment, F6 goes back to the last one kept. The real save is never written.",
+  "github": "MarcoAFSchaefer/trainer-vault"
+}
