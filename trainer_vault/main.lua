@@ -398,8 +398,8 @@ return function(mod)
           -- The Vault Badge, this mod's mark in the Trainer Badges family: drawn
           -- here, on a 100-unit square, so no picture file is needed.
           local G = love.graphics
-          local SHAPE = { 50,5, 88,19, 88,52, 82,70, 68,84, 50,95, 32,84, 18,70, 12,52, 12,19 }
-          local LIGHT = { 50,5, 12,19, 12,52, 18,70, 32,84, 50,95 }
+          local SHAPE = { 32,8, 68,8, 92,32, 92,68, 68,92, 32,92, 8,68, 8,32 }
+          local LIGHT = { 32,8, 68,8, 92,32, 8,68, 8,32 }
           local function fillAt(pts, x, y, k, f)
             local t = {}
             for i = 1, #pts, 2 do
@@ -412,10 +412,13 @@ return function(mod)
             local k, a = size / 100, alpha or 1
             local r, g, b, a0 = G.getColor()
             G.setColor(0.85, 0.88, 0.92, a); fillAt(SHAPE, x, y, k, 1)
-            G.setColor(0.16, 0.62, 0.56, a); fillAt(SHAPE, x, y, k, 0.8)
-            G.setColor(1, 1, 1, 0.3 * a); fillAt(LIGHT, x, y, k, 0.8)
-            G.setColor(0.95, 0.97, 1, a); G.circle("fill", x + 50 * k, y + 46 * k, 13 * k)
-            G.setColor(0.16, 0.62, 0.56, a); G.circle("fill", x + 50 * k, y + 46 * k, 6 * k)
+            G.setColor(0.31, 0.72, 0.23, a); fillAt(SHAPE, x, y, k, 0.82)
+            G.setColor(1, 1, 1, 0.28 * a); fillAt(LIGHT, x, y, k, 0.82)
+            local width = G.getLineWidth()
+            G.setColor(1, 1, 1, 0.8 * a); G.setLineWidth(math.max(1, 5 * k))
+            G.circle("line", x + 50 * k, y + 50 * k, 17 * k)
+            G.circle("fill", x + 50 * k, y + 50 * k, 5 * k)
+            G.setLineWidth(width)
             G.setColor(r, g, b, a0)
           end
         end)(),

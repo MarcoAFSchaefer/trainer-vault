@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-6 -6 112 112"><g transform="translate(0 0) scale(1.0)">
+<defs><linearGradient id="fvault" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d2f7b8"/><stop offset=".5" stop-color="#4fb83a"/><stop offset="1" stop-color="#1c6a17"/></linearGradient>
+<linearGradient id="rvault" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9d2de"/><stop offset="1" stop-color="#77828f"/></linearGradient></defs>
+<g transform="translate(0 3)" fill="#000" opacity=".35"><path d="M32 8H68L92 32V68L68 92H32L8 68V32z"/></g>
+<g fill="url(#fvault)" stroke="url(#rvault)" stroke-width="5" stroke-linejoin="round"><path d="M32 8H68L92 32V68L68 92H32L8 68V32z"/></g>
+<g fill="#fff" opacity=".28"><path d="M32 8H68L92 32L8 68V32z" opacity=".8"/></g><g fill="#000" opacity=".3"><path d="M92 32V68L68 92H32L8 68z" opacity=".5"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.2" stroke-linejoin="round"><circle cx="50" cy="50" r="19"/><circle cx="50" cy="50" r="6"/><path d="M50 31V17M50 69V83M31 50H17M69 50H83M36.500 36.500L27 27M63.500 63.500L73 73M63.500 36.500L73 27M36.500 63.500L27 73"/></g>
+<ellipse cx="33" cy="21" rx="7" ry="3.1" fill="#fff" opacity=".6" transform="rotate(-28 33 21)"/></g></svg>

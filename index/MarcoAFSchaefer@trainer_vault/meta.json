@@ -1,0 +1,35 @@
+{
+  "id": "trainer_vault",
+  "title": "Trainer Vault",
+  "author": "MarcoAFSchaefer",
+  "summary": "Temporary saves beside the real one: kept by themselves on a catch, level up, heal and arrival, listed in a panel to go back to, and offered when the game was closed without saving.",
+  "version": "0.1.0",
+  "categories": [
+    "GAMEPLAY",
+    "QOL"
+  ],
+  "tags": [
+    "save",
+    "autosave",
+    "backup",
+    "undo",
+    "frlg"
+  ],
+  "repo": "https://github.com/MarcoAFSchaefer/trainer-vault",
+  "github": "MarcoAFSchaefer/trainer-vault",
+  "automatic_version_check": true,
+  "api": 3,
+  "game_version": "0.0.0-dev || >=0.3.93 <2.0.0",
+  "games": [
+    "firered",
+    "leafgreen"
+  ],
+  "profile": "content",
+  "affects_link": false,
+  "permissions": [
+    "engine_internals"
+  ],
+  "dependencies": [],
+  "conflicts": [],
+  "license": "MIT"
+}
